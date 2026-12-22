@@ -1,5 +1,2 @@
-<<<<<<< HEAD
 Massage from main branch
-=======
 Massage from feature branch
->>>>>>> feature-greeting
